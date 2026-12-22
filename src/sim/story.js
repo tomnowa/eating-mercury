@@ -53,7 +53,7 @@ export const CH = [
     [['venus', 14, 2]],
     'Cooling',
     'Floating radiators pull the heat out',
-    'They grow to cover a third of the sky. Shade alone would take seven centuries; this takes less than one.',
+    'They grow to cover a third of the sky and finish the cooling by year 95. With the shade alone, it would take until about year 700.',
   ],
   [
     53,

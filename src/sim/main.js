@@ -5,6 +5,7 @@ import { CH, SH, DUR, shotAt, yearAt, secAt } from './story.js';
 import { AU, RD, EL, kep, at, where, ang, wrap } from './orbits.js';
 import { NOISE, VS, FS, HF } from './shaders.js';
 import { inject } from '@vercel/analytics';
+import { shareButton } from '../share.js';
 import '../site.css';
 import './sim.css';
 
@@ -887,6 +888,14 @@ const loop = (n) => {
   if (!hold) frame(dt);
   requestAnimationFrame(loop);
 };
+// share the year on screen
+shareButton($('share'), () => {
+  const y = Math.round(yearAt(T));
+  return {
+    title: y ? `Three worlds, one Sun: year ${y}` : document.title,
+    url: `${location.origin}/${y ? `#year-${y}` : ''}`,
+  };
+});
 // links such as /#year-53 open the film at that year; leaving the page keeps your place
 const fromHash = () => {
   const m = /^#year-(\d+)$/.exec(location.hash);

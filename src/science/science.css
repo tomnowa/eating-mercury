@@ -371,3 +371,23 @@ li {
     font-size: 15px;
   }
 }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 20px;
+}
+header .share {
+  min-height: 44px;
+}
+@media (max-width: 640px) {
+  .share.said {
+    min-width: 128px;
+  }
+  header .share {
+    min-height: 40px;
+    padding: 0 14px;
+  }
+}

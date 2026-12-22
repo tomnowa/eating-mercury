@@ -4,6 +4,7 @@ import science from '../data/science.json';
 import model from '../data/model.json';
 import { lineChart } from './charts.js';
 import { inject } from '@vercel/analytics';
+import { shareButton } from '../share.js';
 
 inject();
 
@@ -115,3 +116,6 @@ $('ranges').innerHTML =
       return `<div><b>${name}</b><span>Years ${lo} to ${hi}</span><i style="--c:var(--${k});left:${at(lo)}%;width:${at(hi) - at(lo)}%"></i><u style="left:${at(film)}%" title="In the film: year ${film}"></u></div>`;
     })
     .join('') + '<p class="note">The white mark is the date in the film.</p>';
+
+// ---------- sharing
+shareButton($('share'), () => ({ title: document.title, url: `${location.origin}/science` }));

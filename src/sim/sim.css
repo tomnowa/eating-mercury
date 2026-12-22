@@ -404,3 +404,26 @@ header {
     padding-top: 20px;
   }
 }
+
+@media (max-width: 820px) {
+  .share {
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+    position: relative;
+  }
+  .share span {
+    position: absolute;
+    right: 0;
+    bottom: 54px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: var(--ink);
+    color: #0b0c12;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .share.said span {
+    opacity: 1;
+  }
+}

@@ -18,7 +18,15 @@
       content="Watch Mercury become a swarm around the Sun, then Venus and Mars become worlds you could walk on. Real distances, real orbits, about 200 years in three minutes."
     />
     <meta property="og:url" content="%SITE%/" />
-    <meta property="og:image" content="%SITE%/og.jpg" />
+    <meta property="og:site_name" content="Three worlds, one Sun" />
+    <meta property="og:image" content="%SITE%/card-film.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Earth beside Venus and Mars, both with blue oceans and green land. Walk outside on Venus in year 115, on Mars in year 139."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="/src/site.css" />
     <link rel="stylesheet" href="/src/sim/sim.css" />
@@ -132,6 +140,21 @@
             <input type="range" id="t" min="0" max="1000" value="0" step="1" aria-label="Project year" />
             <div id="knob"></div>
           </div>
+          <button id="share" class="share" aria-live="polite" title="Share this moment">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 18 18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M9 11.5V2M5.5 5.2 9 1.8l3.5 3.4M3 9v6.2h12V9" /></svg
+            ><span>Share</span>
+          </button>
         </div>
       </section>
     </main>
