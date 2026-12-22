@@ -3,6 +3,9 @@ import './science.css';
 import science from '../data/science.json';
 import model from '../data/model.json';
 import { lineChart } from './charts.js';
+import { inject } from '@vercel/analytics';
+
+inject();
 
 const $ = (id) => document.getElementById(id);
 const celsius = (k) => k - 273.15;

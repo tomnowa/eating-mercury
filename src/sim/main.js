@@ -4,8 +4,11 @@ import { clamp, mix, ss } from './util.js';
 import { CH, SH, DUR, shotAt, yearAt, secAt } from './story.js';
 import { AU, RD, EL, kep, at, where, ang, wrap } from './orbits.js';
 import { NOISE, VS, FS, HF } from './shaders.js';
+import { inject } from '@vercel/analytics';
 import '../site.css';
 import './sim.css';
+
+inject();
 
 const ROWS = model.rows; // one row per year, columns named in model.json
 const row = (y) => {
