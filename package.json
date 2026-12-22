@@ -1,0 +1,23 @@
+{
+  "name": "eating-mercury",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@fontsource-variable/familjen-grotesk": "^5.3.1",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "vite": "^8.4.5"
+  }
+}

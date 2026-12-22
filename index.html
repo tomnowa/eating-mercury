@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Three worlds, one Sun</title>
+    <meta
+      name="description"
+      content="Watch Mercury become a swarm around the Sun, then Venus and Mars become worlds you could walk on. Real distances, real orbits, about 200 years in three minutes."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#050509" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="%SITE%/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Three worlds, one Sun" />
+    <meta
+      property="og:description"
+      content="Watch Mercury become a swarm around the Sun, then Venus and Mars become worlds you could walk on. Real distances, real orbits, about 200 years in three minutes."
+    />
+    <meta property="og:url" content="%SITE%/" />
+    <meta property="og:image" content="%SITE%/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="stylesheet" href="/src/sim/sim.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas
+        id="gl"
+        aria-label="Animated view of the solar system, zooming between the Sun, Mercury, Venus, Earth and Mars"
+      ></canvas>
+
+      <header>
+        <div>
+          <div class="brand">
+            <h1>Three worlds, one Sun</h1>
+            <nav class="tabs" aria-label="Pages">
+              <a href="/" aria-current="page">Simulation</a><a href="/science">The science</a>
+            </nav>
+          </div>
+          <div id="year"><small>Year</small><span id="yn">0</span></div>
+        </div>
+        <div id="rt">
+          <nav id="cams" aria-label="Camera">
+            <button data-c="auto" aria-pressed="true">Story</button
+            ><button data-c="system" aria-pressed="false">Solar system</button
+            ><button data-c="mercury" aria-pressed="false">Mercury</button
+            ><button data-c="venus" aria-pressed="false">Venus</button
+            ><button data-c="earth" aria-pressed="false">Earth</button
+            ><button data-c="mars" aria-pressed="false">Mars</button>
+          </nav>
+          <div id="sc">
+            <span id="barn"></span>
+            <div id="bar"></div>
+            <span id="at"></span>
+          </div>
+        </div>
+      </header>
+      <div id="tags" aria-hidden="true"></div>
+      <button id="big" hidden>
+        <svg width="22" height="22"><path d="M5 2l14 9-14 9z" fill="currentColor" /></svg><span></span>
+      </button>
+
+      <section id="foot">
+        <div id="mid">
+          <div id="cap">
+            <h2 id="ct"></h2>
+            <p id="cx"></p>
+          </div>
+          <div class="w" id="v">
+            <h3>Venus <span id="vs"></span></h3>
+            <svg id="vg" role="img" aria-label="Venus surface temperature through the project"></svg>
+            <dl>
+              <div>
+                <dt>Surface</dt>
+                <dd id="v1"></dd>
+              </div>
+              <div>
+                <dt>Pressure</dt>
+                <dd id="v2"></dd>
+              </div>
+              <div>
+                <dt>Oxygen</dt>
+                <dd id="v3"></dd>
+              </div>
+              <div>
+                <dt id="v4l">Ocean</dt>
+                <dd id="v4"></dd>
+              </div>
+            </dl>
+          </div>
+          <div class="w" id="m">
+            <h3>Mars <span id="ms"></span></h3>
+            <svg id="mg" role="img" aria-label="Mars surface temperature through the project"></svg>
+            <dl>
+              <div>
+                <dt>Surface</dt>
+                <dd id="m1"></dd>
+              </div>
+              <div>
+                <dt>Pressure</dt>
+                <dd id="m2"></dd>
+              </div>
+              <div>
+                <dt>Oxygen</dt>
+                <dd id="m3"></dd>
+              </div>
+              <div>
+                <dt>Ocean</dt>
+                <dd id="m4"></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+        <div id="ctl">
+          <button id="play" aria-label="Pause"></button
+          ><button id="re" aria-label="Restart from the beginning" title="Restart">
+            <svg
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 10a6.2 6.2 0 1 0 2-4.6M6.4 1.8v4h4" />
+            </svg>
+          </button>
+          <div id="tl">
+            <div id="seg"></div>
+            <input type="range" id="t" min="0" max="1000" value="0" step="1" aria-label="Project year" />
+            <div id="knob"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <noscript
+      ><p style="position: fixed; inset: auto 16px 45%; text-align: center">
+        This film needs JavaScript. <a href="/science" style="color: inherit">Read the science instead.</a>
+      </p></noscript
+    >
+    <script type="module" src="/src/sim/main.js"></script>
+  </body>
+</html>

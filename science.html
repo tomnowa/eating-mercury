@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>The science of Three worlds, one Sun</title>
+    <meta
+      name="description"
+      content="How long would it really take to terraform Venus and Mars with a Dyson swarm? The heat model, the numbers and the sources behind the film."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#050509" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="%SITE%/science" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The science of Three worlds, one Sun" />
+    <meta
+      property="og:description"
+      content="How long would it really take to terraform Venus and Mars with a Dyson swarm? The heat model, the numbers and the sources behind the film."
+    />
+    <meta property="og:url" content="%SITE%/science" />
+    <meta property="og:image" content="%SITE%/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="stylesheet" href="/src/science/science.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <p>Three worlds, one Sun</p>
+        <nav class="tabs" aria-label="Pages">
+          <a href="/">Simulation</a><a href="/science" aria-current="page">The science</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="band" id="answer">
+        <h1>You could walk outside on Venus in year 115, and on Mars in year 139</h1>
+        <p class="lead">
+          The count starts when the first machines land on Mercury. They take the planet apart and turn it
+          into a swarm of collectors around the Sun. The swarm powers everything that follows.
+        </p>
+        <div
+          class="plan"
+          id="plan"
+          role="group"
+          aria-label="Project timeline. Select a stage to watch it in the film"
+        ></div>
+        <p class="note">Select any bar to watch that stage in the film.</p>
+        <nav class="toc" aria-label="On this page">
+          <a href="#mercury">Mercury</a><a href="#venus">Venus</a><a href="#mars">Mars</a
+          ><a href="#doubt">How sure is this?</a><a href="#numbers">The numbers</a
+          ><a href="#film">What the film shows</a><a href="#sources">Sources</a>
+        </nav>
+      </section>
+
+      <section class="band merc" id="mercury">
+        <h2>Mercury gives more power than the job can use</h2>
+        <div class="two">
+          <div>
+            <p>
+              This part follows
+              <a href="https://github.com/RokoMijic/MercurialDyson/blob/main/written_report.md"
+                >Roko Mijic’s Mercurial Dyson report</a
+              >. A thousand-tonne seed factory copies itself until its machines cover the planet, which takes
+              about 310 days. Launchers then throw the whole of Mercury into orbit by about year 5, at 3.4 ×
+              10<sup>15</sup> kg every second.
+            </p>
+            <p>
+              Next to that, every job on Venus and Mars is small. Energy and factories never set the pace.
+              <strong>Heat does:</strong> how fast it can leave Venus, and how fast it can safely arrive at
+              Mars.
+            </p>
+            <p><a class="watch" href="/#year-3">Watch Mercury come apart</a></p>
+          </div>
+          <table class="stack">
+            <thead>
+              <tr>
+                <th>Job</th>
+                <th>What it takes</th>
+                <th>Next to Mercury</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Shade Venus</td>
+                <td>A disc 25,500 km wide, about 3 × 10<sup>12</sup> kg</td>
+                <td>A hundred-billionth of the planet</td>
+              </tr>
+              <tr>
+                <td>Cool Venus</td>
+                <td>Radiators over a third of the sky, about 3 × 10<sup>15</sup> kg</td>
+                <td>About what covered Mercury on day 310</td>
+              </tr>
+              <tr>
+                <td>Launch its carbon dioxide</td>
+                <td>4 × 10<sup>11</sup> kg a second</td>
+                <td>1/8,500 of the launch rate</td>
+              </tr>
+              <tr>
+                <td>Ship Mars its air</td>
+                <td>3.8 × 10<sup>18</sup> kg over 55 years</td>
+                <td>Less than a millionth of the launch rate</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="band venus" id="venus">
+        <h2>Venus is a heat problem</h2>
+        <p class="lead">
+          Its air is 90 times heavier than Earth’s and hot enough to melt lead. All that heat has to go
+          somewhere before anything else can happen.
+        </p>
+        <figure>
+          <figcaption>
+            <b>Machines cut the cooling from about 700 years to under 90</b
+            ><span>Surface temperature of Venus, °C, by project year</span>
+          </figcaption>
+          <div class="chart" id="cooling"></div>
+        </figure>
+        <ol class="steps">
+          <li>
+            <h3>Years 4 to 8: shade</h3>
+            <p>
+              A disc a million kilometres sunward of Venus blocks all its sunlight. To freeze its carbon
+              dioxide, Venus must then lose 4.4 × 10<sup>26</sup> joules, more than the Sun puts out in a
+              second.
+            </p>
+            <a class="watch" href="/#year-6">Watch it</a>
+          </li>
+          <li>
+            <h3>Years 8 to 53: radiators</h3>
+            <p>
+              Shade alone is slow, because a colder planet glows more weakly. So heat pumps floating high in
+              the air push heat into panels at about 330 °C. Those shed roughly seven times what the planet
+              does, even after paying for the pumping.
+            </p>
+            <a class="watch" href="/#year-30">Watch it</a>
+          </li>
+          <li>
+            <h3>Year 53: carbon dioxide rain</h3>
+            <p>
+              Below 31 °C the crushing air turns liquid. At its peak the ocean it forms covers about
+              two-thirds of Venus.
+            </p>
+            <a class="watch" href="/#year-58">Watch it</a>
+          </li>
+          <li>
+            <h3>Years 53 to 95: launch it</h3>
+            <p>
+              Burying the carbon dioxide would leave dry ice 640 metres deep under a warm world. Throwing it
+              off the planet takes as much energy as the Sun gives out in about a minute, and leaves nothing
+              behind to leak.
+            </p>
+            <a class="watch" href="/#year-75">Watch it</a>
+          </li>
+          <li>
+            <h3>Years 95 to 115: seas and air</h3>
+            <p>
+              Ice comes from Iapetus, a moon of Saturn. It has to be lowered on electromagnetic brakes,
+              because simply dropping it would release twice the heat just removed. Oxygen is split from some
+              of the carbon dioxide.
+            </p>
+            <a class="watch" href="/#year-108">Watch it</a>
+          </li>
+          <li>
+            <h3>Years 115 to 180: oceans</h3>
+            <p>
+              The first ice floods about 14% of the surface. Another 65 years at the same rate floods half.
+            </p>
+            <a class="watch" href="/#year-165">Watch it</a>
+          </li>
+        </ol>
+        <p class="aside">
+          Venus stays hot underfoot. In year 115, rock is above boiling about 18 metres down, and the ground
+          gives off around 100 times as much heat as Earth’s. Expect hot springs, and wells that need care,
+          for centuries.
+        </p>
+      </section>
+
+      <section class="band mars" id="mars">
+        <h2>Mars is a delivery problem</h2>
+        <p class="lead">
+          Mars has <a href="https://arxiv.org/pdf/2603.00402">only about 20 mbar</a> of carbon dioxide within
+          reach, so nearly all its air comes from Venus’s leftovers.
+        </p>
+        <figure>
+          <figcaption>
+            <b>Suits come off three years after the first shipment; masks take 55</b
+            ><span>Air pressure on Mars, bar, by project year</span>
+          </figcaption>
+          <div class="chart" id="pressure"></div>
+        </figure>
+        <div class="cols">
+          <div>
+            <h3>Mirrors warm it first</h3>
+            <p>
+              From year 20, orbiting mirrors bring Mars as much absorbed sunlight as Earth gets. The usual
+              plan is a thick blanket of carbon dioxide, which is poisonous and would later have to be
+              removed.
+            </p>
+          </div>
+          <div>
+            <h3>Air can arrive too fast</h3>
+            <p>
+              If 55 years of shipments simply fell in, they would heat Mars with 370 watts on every square
+              metre and cook it. Catchers in orbit absorb two-thirds of that. The rest warms the planet.
+            </p>
+          </div>
+          <div>
+            <h3>No magnetic shield needed</h3>
+            <p>
+              Mars loses about
+              <a href="https://physicstoday.aip.org/quick-study/how-did-mars-lose-its-atmosphere-and-water"
+                >2 to 3 kg of air a second</a
+              >. Even at a thousand times that rate, one bar would last 40 million years. That much air also
+              blocks radiation better than Earth’s does.
+            </p>
+          </div>
+          <div>
+            <h3>Its own water is not enough</h3>
+            <p>
+              Mars has about
+              <a href="https://ntrs.nasa.gov/api/citations/20160003145/downloads/20160003145.pdf"
+                >34 metres of water</a
+              >
+              spread evenly. The 20 metres that melts easily floods just 2% of the planet. Imported ice raises
+              that to 15% by year 180.
+            </p>
+          </div>
+        </div>
+        <p><a class="watch" href="/#year-90">Watch the first air cross to Mars</a></p>
+      </section>
+
+      <section class="band" id="doubt">
+        <h2>The dates could move by decades</h2>
+        <div class="two">
+          <div>
+            <p>
+              The film shows one design. The model was run 400 times with different assumptions about
+              radiators, launchers and how the cold air sheds heat. The bars show where the middle 90% of runs
+              landed.
+            </p>
+            <div id="ranges" class="ranges"></div>
+            <p class="note">Mars finishes first in about one run in eight.</p>
+          </div>
+          <figure>
+            <figcaption>
+              <b>The first tenth of the sky saves about 420 years</b
+              ><span>Year Venus is clear of carbon dioxide, by share of the planet under radiators</span>
+            </figcaption>
+            <div class="chart short" id="sweep"></div>
+          </figure>
+        </div>
+        <div class="cols">
+          <div>
+            <h3>Launch rate matters</h3>
+            <p>Halving it delays a clear Venus by 37 years. Doubling it saves 15.</p>
+          </div>
+          <div>
+            <h3>Some dates are choices</h3>
+            <p>
+              The 20 years for Venus’s seas and air, the 5 years to start the air plant and the 55 years of
+              Mars shipments were chosen, then checked against heat limits. The model did not produce them.
+            </p>
+          </div>
+          <div>
+            <h3>Breathable is not alive</h3>
+            <p>
+              Soil, forests and stable ecosystems would take far longer. Nobody has a sound way to date them.
+            </p>
+          </div>
+          <div>
+            <h3>Mars’s warmth is a guess</h3>
+            <p>
+              It assumes the same greenhouse effect as Earth, 33 °C, once the air is thick. That needs a
+              proper climate model.
+            </p>
+          </div>
+        </div>
+        <p class="note">
+          The plan also leaves out politics, cost and accidents, and assumes the swarm leaves gaps so the
+          planets keep their sunlight.
+        </p>
+      </section>
+
+      <section class="band sums" id="numbers">
+        <h2>Check the big numbers yourself</h2>
+        <dl>
+          <div>
+            <dt>Heat Venus must lose</dt>
+            <dd>
+              4.7 × 10<sup>20</sup> kg of carbon dioxide × 9.4 × 10<sup>5</sup> J/kg, from hot gas to solid
+            </dd>
+            <dd class="r">4.4 × 10<sup>26</sup> J</dd>
+          </div>
+          <div>
+            <dt>The usual cooling time</dt>
+            <dd>4.4 × 10<sup>26</sup> J ÷ (150 W/m² × 4.6 × 10<sup>14</sup> m²), if the glow never faded</dd>
+            <dd class="r">200 years</dd>
+          </div>
+          <div>
+            <dt>What a radiator sheds</dt>
+            <dd>0.9 × 5.67 × 10<sup>−8</sup> × (600 K)<sup>4</sup> × 0.8 that escapes</dd>
+            <dd class="r">5,300 W/m²</dd>
+          </div>
+          <div>
+            <dt>What is left after pumping</dt>
+            <dd>5,300 ÷ (1 + 2 × (600 ÷ 195 − 1)), with pumps at half their ideal efficiency</dd>
+            <dd class="r">1,000 W/m²</dd>
+          </div>
+          <div>
+            <dt>Energy to launch it all</dt>
+            <dd>½ × (10,360 m/s)² × 4.7 × 10<sup>20</sup> kg</dd>
+            <dd class="r">2.5 × 10<sup>28</sup> J</dd>
+          </div>
+          <div>
+            <dt>Venus to Mars</dt>
+            <dd>½ × ((0.723 + 1.524) ÷ 2)<sup>1.5</sup> years, half of one transfer orbit</dd>
+            <dd class="r">217 days</dd>
+          </div>
+          <div>
+            <dt>One bar of air for Mars</dt>
+            <dd>100,000 Pa ÷ 3.73 m/s² × 1.44 × 10<sup>14</sup> m²</dd>
+            <dd class="r">3.9 × 10<sup>18</sup> kg</dd>
+          </div>
+        </dl>
+        <h3>How the model works</h3>
+        <p>
+          Venus is one column of real carbon dioxide sitting on rock that conducts heat. The model steps it
+          through time, 18 days at a go, until the last carbon dioxide is gone. It has no weather, and no
+          difference between poles and equator. Sea areas come from filling measured terrain from the bottom
+          up.
+        </p>
+        <p>
+          The code is in the
+          <a href="https://github.com/tomnowa/eating-mercury/tree/main/model">model folder on GitHub</a>.
+          Running it rebuilds every chart on this page and the data behind the film.
+        </p>
+      </section>
+
+      <section class="band" id="film">
+        <h2>What the film gets right, and what it bends</h2>
+        <div class="two">
+          <div>
+            <h3>True to life</h3>
+            <ul>
+              <li>Distances, orbits and planet sizes</li>
+              <li>Temperatures, pressures, oxygen and sea areas, year by year, from the model</li>
+              <li>
+                Cargo routes: each load leaves when the planets line up and follows a real transfer orbit
+              </li>
+              <li>
+                Coastlines on both planets, from spacecraft height maps. About 3% of Venus was never measured,
+                so those gaps are smoothed over
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Bent so you can see it</h3>
+            <ul>
+              <li>Planets circle in slow motion compared with the year counter</li>
+              <li>Busy years get more screen time than quiet ones</li>
+              <li>
+                The Sun’s glare, the swarm’s dots, and the streams and mirrors near planets are drawn too
+                large
+              </li>
+              <li>Venus is lit while the shade is closed, when it would really be pitch dark</li>
+              <li>
+                Venus’s ground colours are invented from its height map. Clouds, plants and city lights are
+                imagined
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="sources">
+        <h2>Sources</h2>
+        <ul class="src">
+          <li>
+            <a href="https://github.com/RokoMijic/MercurialDyson/blob/main/written_report.md"
+              >Mercurial Dyson</a
+            >, Roko Mijic. Everything about taking Mercury apart
+          </li>
+          <li>
+            <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html">Venus</a> and
+            <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html">Mars</a> fact sheets, NASA
+          </li>
+          <li>
+            <a href="https://arxiv.org/pdf/2203.06722">Cloud Continents</a>, 2022. Sums up Paul Birch’s 1991
+            plan for Venus
+          </li>
+          <li>
+            <a href="https://arxiv.org/pdf/2603.00402"
+              >Terraforming Mars: Mass, Forcing, and Industrial Throughput Constraints</a
+            >. Mars’s carbon dioxide
+          </li>
+          <li>
+            <a href="https://ntrs.nasa.gov/api/citations/20160003145/downloads/20160003145.pdf"
+              >Clifford and McCubbin</a
+            >, NASA. Mars’s water
+          </li>
+          <li>
+            <a href="https://physicstoday.aip.org/quick-study/how-did-mars-lose-its-atmosphere-and-water"
+              >How did Mars lose its atmosphere and water?</a
+            >, Bruce Jakosky, Physics Today
+          </li>
+          <li>
+            <a href="https://en.wikipedia.org/wiki/Iapetus_(moon)">Iapetus</a>, Wikipedia. Its mass and ice
+          </li>
+          <li><a href="http://www.coolprop.org/">CoolProp</a>. Properties of carbon dioxide</li>
+          <li>
+            Venus heights:
+            <a href="https://planetarymaps.usgs.gov/mosaic/Venus_Magellan_Topography_Global_4641m_v02.tif"
+              >Magellan, USGS</a
+            >. Mars heights:
+            <a href="https://pds-geosciences.wustl.edu/missions/mgs/megdr.html">MOLA, NASA</a>
+          </li>
+          <li>
+            Mars and Mercury colour:
+            <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a>,
+            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Earth: NASA Blue Marble
+          </li>
+        </ul>
+        <p class="end"><a class="big" href="/">Watch the film</a></p>
+      </section>
+    </main>
+    <script type="module" src="/src/science/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+numpy
+scipy
+CoolProp==8.1.0
+pillow
+tifffile  # only for make_maps.py
